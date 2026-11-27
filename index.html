@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palavra Secreta</title>
+<meta name="description" content="Jogo de palavras em família: esconda uma palavra, dê uma dica e veja quem chega mais perto.">
+<meta property="og:title" content="Palavra Secreta">
+<meta property="og:description" content="Vem jogar com a gente! Esconda uma palavra, dê uma dica e veja quem chega mais perto.">
+<script>
+  // Leva para o jogo, mantendo o código de convite (?convite=...)
+  var JOGO = 'https://script.google.com/macros/s/AKfycbx0RniX2mW53TUJ648XYfMctmIJkHRhIdutqBNMdHb_jjKXcOqrsLlmIZVh2fy6I8ZE/exec';
+  location.replace(JOGO + location.search);
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0F1626;color:#E8ECF5;font-family:system-ui,sans-serif;text-align:center}
+  a{color:#F2B84B;font-weight:600}
+  .q{width:72px;height:72px;margin:0 auto 16px;border-radius:20px;background:#F2B84B;color:#0F1626;font-size:42px;font-weight:700;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<div>
+  <div class="q">?</div>
+  <p>Abrindo o Palavra Secreta…</p>
+  <p><a id="ir" href="https://script.google.com/macros/s/AKfycbx0RniX2mW53TUJ648XYfMctmIJkHRhIdutqBNMdHb_jjKXcOqrsLlmIZVh2fy6I8ZE/exec">Toque aqui se não abrir</a></p>
+</div>
+<script>document.getElementById('ir').href = JOGO + location.search;</script>
+</body>
+</html>
